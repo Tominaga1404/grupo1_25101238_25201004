@@ -1,0 +1,9 @@
+# Se o servidor apontar para a raiz do projeto, redireciona tudo para public/
+# e bloqueia arquivos sensíveis. O ideal é o DocumentRoot apontar direto para public/.
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(config|controllers|models|views|logs|sql|migrations|scripts|_antigo)(/|$) - [F,L]
+RewriteRule ^(LEIAME.*\.md|respostas\.md|.*\.sql)$ - [F,L]
+RewriteRule ^$ public/ [L]
+RewriteCond %{REQUEST_URI} !/public/
+RewriteRule ^(.*)$ public/$1 [L]

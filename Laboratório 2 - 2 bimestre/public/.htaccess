@@ -1,0 +1,6 @@
+# Envia toda requisição que não for arquivo/pasta real para o front controller
+Options -Indexes
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]

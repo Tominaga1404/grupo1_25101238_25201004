@@ -1,0 +1,12 @@
+# Log de erros: é gerado pelo sistema durante o uso
+logs/*.log
+
+# Código da versão anterior (guardado só como referência)
+_antigo/
+
+# Arquivos de sistema e de editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
